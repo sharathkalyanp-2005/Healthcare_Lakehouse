@@ -1,0 +1,26 @@
+.env
+sparks/logs/
+HCL/
+docker/
+app/data/
+airflow/logs/
+sparks/warehouse/
+spark/jars/
+__pycache__/.env
+
+# Generated/cache files
+__pycache__/
+*.py[cod]
+
+# Airflow
+airflow/logs/
+
+# Spark
+sparks/logs/
+sparks/warehouse/
+sparks/jars/
+
+# Local/project-specific folders
+HCL/
+docker/
+app/data/
